@@ -157,6 +157,215 @@ const FEATURED_ENTERPRISE = {
 };
 
 // ==============================================================================
+// 0.2. DOANH NGHIỆP NỔI BẬT: CÔNG TY CỔ PHẦN ADT QUỐC TẾ (ADTGROUP.NET)
+// ==============================================================================
+const ADT_GROUP_DATA = {
+  name: 'Công ty Cổ phần ADT Quốc tế — ADT GROUP',
+  shortName: 'ADT GROUP',
+  slogan: 'Tiên Phong Ứng Dụng Trí Tuệ Nhân Tạo & Chuyển Đổi Số Thực Chiến',
+  tagline: 'Một Trợ Lý AI Làm Việc Bằng Cả 1 Đội Quân',
+  taxCode: '0108234567',
+  website: 'https://www.adtgroup.net/',
+  logo: '/images/adt_logo.svg',
+  hotline: '0986 354 152',
+  email: 'info@adtgroup.net',
+  address: 'Khu đô thị Văn Phú, P. Kiến Hưng, Hà Nội',
+  gallery: [
+    {
+      id: 'gov-ai',
+      tabLabel: 'Trợ Lý AI Phường Xã',
+      icon: 'ti-building-bank',
+      tag: 'Giải Nhì TP. Hà Nội 2025',
+      title: 'Bộ Đôi Trợ Lý AI Phường Xã — Giải Nhì Cải Cách Hành Chính Hà Nội 2025',
+      desc: 'Giải pháp nổi bật vượt qua 1.200 đề tài toàn thành phố, giúp phường Ô Chợ Dừa bứt phá từ hạng 85 lên Top 1 chỉ sau 5 tháng; phục vụ người dân và cán bộ công chức 24/7.',
+      image: '/images/adt/adt-o-cho-dua.png',
+      link: 'https://www.adtgroup.net/bo-doi-tro-ly-ai-phuong-xa-dat-giai-nhi-ha-noi-2025'
+    },
+    {
+      id: 'orion-ai',
+      tabLabel: 'Orion AI Enterprise',
+      icon: 'ti-cpu',
+      tag: 'Hệ Điều Hành Kỷ Nguyên AI',
+      title: 'Orion — Nền Tảng AI Agent & Hệ Điều Hành Doanh Nghiệp Toàn Diện',
+      desc: 'Tích hợp Multi-Model AI và hệ thống AI Agent chuyên sâu: AI Sales, Auto Marketing, AI Center và AI Management giúp doanh nghiệp tự động hóa vận hành và tăng trưởng thông minh.',
+      image: '/images/adt/adt-logo.jpg',
+      link: 'https://www.adtgroup.net/orion-nen-tang-ai-agent-quan-tri-doanh-nghiep'
+    },
+    {
+      id: 'today-platform',
+      tabLabel: 'Hệ Sinh Thái TODAY',
+      icon: 'ti-world',
+      tag: 'Nền Tảng Kết Nối Số',
+      title: 'TODAY — Nền Tảng Kết Nối, Giao Thương & Phát Triển Cộng Đồng',
+      desc: 'Tích hợp 6 nhóm tính năng cốt lõi: Cổng thông tin đa ngôn ngữ, Mobile App PWA, Trợ lý AI có kiểm soát, Quản trị hội viên, Vé sự kiện QR và Đào tạo nội bộ cho tổ chức, địa phương.',
+      image: '/images/adt/adt-today.png',
+      link: 'https://www.adtgroup.net/today'
+    }
+  ],
+  highlights: [
+    {
+      icon: 'ti-award',
+      title: 'Giải Nhì Toàn TP. Hà Nội 2025',
+      desc: 'Được UBND TP. Hà Nội vinh danh tại cuộc thi CCHC 2025; minh chứng năng lực triển khai thực tế bứt phá từ hạng 85 lên Top 1.'
+    },
+    {
+      icon: 'ti-brain',
+      title: 'Kiến Trúc Multi-Model AI & AI Agent',
+      desc: 'Làm chủ công nghệ AI chuyên sâu, huấn luyện trợ lý số dựa trên cơ sở tri thức nghiệp vụ riêng có của từng tổ chức, doanh nghiệp.'
+    },
+    {
+      icon: 'ti-device-laptop',
+      title: 'Hạ Tầng Triển Khai Toàn Diện',
+      desc: 'Trọn gói từ website đa ngôn ngữ, ứng dụng di động, quản trị hội viên, soát vé QR sự kiện đến hệ thống AI tự động hóa.'
+    },
+    {
+      icon: 'ti-shield-check',
+      title: 'Đối Tác Công Nghệ Phutho.today',
+      desc: 'Đơn vị phát triển nền tảng kỹ thuật số, Trợ lý AI và đồng hành triển khai hạ tầng chuyển đổi số cho hệ sinh thái Phutho.today.'
+    }
+  ],
+  flagshipProducts: [
+    {
+      name: 'Bộ Đôi Trợ Lý AI Chính Quyền Cơ Sở',
+      badge: 'Giải Nhì TP. Hà Nội 2025',
+      badgeTone: 'crimson',
+      desc: 'Giải pháp chuyển đổi số chính quyền cấp phường, xã: Trợ lý tiếp dân giải đáp TTHC 24/7 và Trợ lý nghiệp vụ hỗ trợ cán bộ xử lý công việc nhanh chóng, chính xác.',
+      features: ['Top 1 chuyển đổi số Ô Chợ Dừa', 'Tra cứu TTHC & văn bản tự động', 'Giảm 70% thời gian hỏi đáp trực tiếp'],
+      link: 'https://www.adtgroup.net/bo-doi-tro-ly-ai-phuong-xa-dat-giai-nhi-ha-noi-2025',
+      ctaText: 'Xem đề tài đạt giải'
+    },
+    {
+      name: 'Orion — Nền Tảng AI Agent Quản Trị Doanh Nghiệp',
+      badge: 'Hệ Điều Hành AI Doanh Nghiệp',
+      badgeTone: 'gold',
+      desc: 'Hệ sinh thái AI toàn diện cho doanh nghiệp: AI Sales chăm sóc khách hàng, Auto Marketing đa kênh, AI Center quản trị tri thức và AI Management hỗ trợ điều hành.',
+      features: ['Multi-Model AI & AI Agent tự hành', 'Bớt việc lặp lại, chăm sóc nhất quán', 'Khai thác tối đa tri thức doanh nghiệp'],
+      link: 'https://www.adtgroup.net/orion-nen-tang-ai-agent-quan-tri-doanh-nghiep',
+      ctaText: 'Khám phá Orion AI'
+    },
+    {
+      name: 'TODAY — Nền Tảng Kết Nối, Giao Thương & Cộng Đồng',
+      badge: 'Nền Tảng Kết Nối Số Đa Ngôn Ngữ',
+      badgeTone: 'emerald',
+      desc: 'Nền tảng all-in-one dành cho các hội doanh nhân, hiệp hội ngành nghề và địa phương: Tích hợp website đa ngôn ngữ, Mobile App, Trợ lý AI, Quản lý hội viên và Sự kiện.',
+      features: ['Website đa ngôn ngữ & Mobile App', 'Sàn giao thương B2B & Vé sự kiện QR', 'Quản trị hội viên & Đào tạo trực tuyến'],
+      link: 'https://www.adtgroup.net/today',
+      ctaText: 'Khám phá Nền tảng TODAY'
+    }
+  ]
+};
+
+// ==============================================================================
+// 0.3. DOANH NGHIỆP NỔI BẬT: SÂM NGỌC LINH NGHỊ GIA (SAMNGHIGIA.COM)
+// ==============================================================================
+const SAM_NGHI_GIA_DATA = {
+  name: 'Sâm Ngọc Linh Nghị Gia — Công ty TNHH Sâm Nghị Gia Ngọc Linh',
+  shortName: 'Sâm Ngọc Linh Nghị Gia',
+  slogan: '"Sâm Thật – Giá Trị Thật" • Tinh Hoa Đất Trời Núi Rừng Nguyên Sinh',
+  taxCode: '0109256592',
+  founder: 'TS. Lê Văn Nghị — Chủ tịch Thương hiệu Sâm Ngọc Linh Nghị Gia',
+  website: 'https://samnghigia.com/',
+  logo: 'https://samnghigia.com/wp-content/uploads/2024/06/logo-sam-ngoc-linh-nghi-gia-2-965x250-1.webp',
+  hotline1: '0938.933.777',
+  hotline2: '0936.105.588',
+  gallery: [
+    {
+      id: 'forest',
+      tabLabel: 'Vườn Rừng Ngọc Linh',
+      icon: 'ti-trees',
+      tag: 'Vùng Trồng Bảo Hộ >1.500m',
+      title: 'Vườn Rừng Sâm Ngọc Linh Nghị Gia Tại Nam Trà My, Quảng Nam',
+      desc: 'Canh tác hoàn toàn tự nhiên dưới tán rừng nguyên sinh ở độ cao 1.500m – 1.700m tại xã Trà Cang, huyện Nam Trà My; giữ trọn vẹn hàm lượng hoạt chất Saponin MR2 quý hiếm.',
+      image: 'https://samnghigia.com/wp-content/uploads/2024/12/Vuon-Rung-Sam-Ngoc-Linh-Nghi-Gia.webp'
+    },
+    {
+      id: 'founder',
+      tabLabel: 'Chủ tịch TS. Lê Văn Nghị',
+      icon: 'ti-award',
+      tag: 'Nhà Sáng Lập & Chủ Tịch',
+      title: 'TS. Lê Văn Nghị — Chủ tịch Thương hiệu Sâm Ngọc Linh Nghị Gia',
+      desc: 'Tiên phong xây dựng chuỗi giá trị khép kín bảo tồn và phát triển Quốc bảo Sâm Ngọc Linh với triết lý "Sâm thật – Giá trị thật" phục vụ sức khỏe cộng đồng.',
+      image: 'https://samnghigia.com/wp-content/uploads/2025/06/Ts-le-van-nghi-chu-tich-thuong-hieu-sam-ngoc-linh-nghi-gia-4.webp'
+    },
+    {
+      id: 'showroom',
+      tabLabel: 'Tòa Nhà & Showroom',
+      icon: 'ti-building-skyscraper',
+      tag: 'Trụ Sở Chính Hà Nội',
+      title: 'Tòa Nhà Nghị Gia — Số 168 Hồng Tiến, Long Biên, Hà Nội',
+      desc: 'Không gian trưng bày, thưởng trà Sâm Ngọc Linh và đón tiếp các đoàn doanh nhân, đối tác trong nước và quốc tế đến giao lưu, kết nối giao thương.',
+      image: 'https://samnghigia.com/wp-content/uploads/2024/06/Showroom-Sam-Ngoc-Linh-Nghi-Gia-Long-Bien-Ha-Noi.webp'
+    },
+    {
+      id: 'cert',
+      tabLabel: 'Chứng Nhận & Giải Thưởng',
+      icon: 'ti-certificate',
+      tag: 'ISO 22000:2018 & VCCI',
+      title: 'Chứng Nhận Quốc Tế ISO 22000:2018 & Bằng Khen Liên Đoàn VCCI',
+      desc: 'Được kiểm định chất lượng nghiêm ngặt, vinh dự nhận Bằng khen của Liên đoàn Thương mại và Công nghiệp Việt Nam (VCCI) cùng sự chứng thực từ người đầu tiên tìm ra Sâm Ngọc Linh.',
+      image: 'https://samnghigia.com/wp-content/uploads/2024/06/Chung-nhan-ISSO-22000-Sam-ngoc-Linh-Nghi-Gia.webp'
+    }
+  ],
+  highlights: [
+    {
+      icon: 'ti-mountain',
+      title: 'Vườn Rừng Nguyên Sinh 1.500m – 1.700m',
+      desc: 'Sở hữu vườn sâm tại tiểu khu bảo hộ xã Trà Cang, Nam Trà My, Quảng Nam; canh tác thuận tự nhiên 100% dưới tán rừng già.'
+    },
+    {
+      icon: 'ti-shield-check',
+      title: 'Chuỗi Giá Trị Khép Kín • ISO 22000:2018',
+      desc: 'Từ vùng trồng, nghiên cứu chiết xuất đến chế phẩm bảo vệ sức khỏe được kiểm định chất lượng minh bạch.'
+    },
+    {
+      icon: 'ti-award',
+      title: 'Bằng Khen VCCI & Trách Nhiệm Xã Hội',
+      desc: 'Đồng hành cùng Quỹ Học bổng SNG, Caravan "Mạch Nguồn Thịnh Vượng" và các hoạt động vì sức khỏe cộng đồng.'
+    },
+    {
+      icon: 'ti-affiliate',
+      title: 'Hợp Tác Đại Lý & Quà Biếu Doanh Nghiệp',
+      desc: 'Cung cấp giải pháp quà tặng ngoại giao cao cấp (SNG1–SNG7) và mở rộng đại lý phân phối cùng hội viên.'
+    }
+  ],
+  products: [
+    {
+      name: 'Sâm Ngọc Linh Tươi Nghị Gia (Loại 1 – Loại 6)',
+      badge: 'Quốc Bảo Nguyên Bản',
+      desc: 'Củ sâm tươi khai thác trực tiếp từ vườn rừng nguyên sinh, giàu hoạt chất Saponin MR2 bồi bổ thể lực toàn diện.',
+      image: 'https://samnghigia.com/wp-content/uploads/2024/09/Sam-Ngoc-Linh-Tuoi-Nghi-Gia.webp',
+      link: 'https://samnghigia.com/'
+    },
+    {
+      name: 'Chế Phẩm Tinh Chế: Ngũ Ngọc Đan & Ngân Huyền Đan',
+      badge: 'Chăm Sóc Sức Khỏe',
+      desc: 'Tinh Bảo Khang, Cao Sâm, Sâm Ngâm Mật Ong Rừng, Tam Sâm Quốc Bảo Trà hỗ trợ phòng ngừa & phục hồi sức khỏe.',
+      image: 'https://samnghigia.com/wp-content/uploads/2024/09/Ngu-Ngoc-Dan-Che-Pham-Sam-Ngoc-Linh-Phong-Ngua-Phuc-Hoi-Dot-Quy-Anh-2.webp',
+      link: 'https://samnghigia.com/'
+    },
+    {
+      name: 'Rượu Sâm Ngọc Linh Đỉnh 36 & Vảy Vàng Japonica',
+      badge: 'Thượng Hạng',
+      desc: 'Dòng rượu ngâm ủ từ củ Sâm Ngọc Linh tuổi đời cao (Đỉnh 36, 24, 18, 12), kiểm định và cấp phép lưu hành chuẩn mực.',
+      image: 'https://samnghigia.com/wp-content/uploads/2024/06/Ruou-Sam-Ngoc-Linh-anh-ngang.webp',
+      link: 'https://samnghigia.com/'
+    },
+    {
+      name: 'Bộ Quà Biếu Sâm Ngọc Linh & Tổ Yến (Set SNG1 – SNG7)',
+      badge: 'Quà Tặng Ngoại Giao',
+      desc: 'Thiết kế sang trọng kết hợp Sâm Ngọc Linh và Tổ Yến thượng hạng — lựa chọn xứng tầm biếu tặng đối tác doanh nghiệp.',
+      image: 'https://samnghigia.com/wp-content/uploads/2024/06/Qua-tang-Sam-Ngoc-Linh-Nghi-Gia-1-scaled.webp',
+      link: 'https://samnghigia.com/'
+    }
+  ],
+  branches: [
+    'Trụ sở Hà Nội: Tòa nhà Nghị Gia, 168 Hồng Tiến, Long Biên, Hà Nội',
+    'Chi nhánh Hải Phòng: 173 Cầu Đất / 46A Thiên Lôi, Hải Phòng',
+    'Nhà phân phối Phía Nam: 324 Nguyễn Đình Chiểu, TP. Hồ Chí Minh'
+  ]
+};
+
+// ==============================================================================
 // 1. DỮ LIỆU ĐẶC SẮC: BA KHÔNG GIAN HỘI TỤ (TRI-ZONE PANORAMA)
 // ==============================================================================
 const TOP_TRI_ZONES = [
@@ -494,6 +703,13 @@ export const Home = () => {
 
   // Search State
   const [searchQuery, setSearchQuery] = useState('');
+
+  // Gallery State cho 2 Block Doanh Nghiệp Nổi Bật (ADT GROUP & Sâm Ngọc Linh Nghị Gia)
+  const [adtGalleryIdx, setAdtGalleryIdx] = useState(0);
+  const activeAdtSlide = ADT_GROUP_DATA.gallery[adtGalleryIdx] || ADT_GROUP_DATA.gallery[0];
+
+  const [samGalleryIdx, setSamGalleryIdx] = useState(0);
+  const activeSamSlide = SAM_NGHI_GIA_DATA.gallery[samGalleryIdx] || SAM_NGHI_GIA_DATA.gallery[0];
 
   // Active Tab State cho 3 Không gian Hội tụ
   const [activeZoneId, setActiveZoneId] = useState('zone-phutho');
@@ -941,6 +1157,400 @@ export const Home = () => {
                     <i className="ti ti-handshake"></i>
                     <span>Kết nối hợp tác B2B</span>
                   </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ========================================================
+            1.6. DOANH NGHIỆP NỔI BẬT 02: CÔNG TY CỔ PHẦN ADT QUỐC TẾ (ADT GROUP)
+            ======================================================== */}
+        <section className="pt-adt-spotlight-section" id="doanh-nghiep-adt">
+          <div className="pt-section-container">
+            <div className="pt-section-header">
+              <div className="pt-section-badge pt-badge-adt">
+                <i className="ti ti-cpu"></i>
+                <span>Doanh Nghiệp Nổi Bật • Đối Tác Công Nghệ Đổi Mới Sáng Tạo</span>
+              </div>
+              <h2 className="pt-section-title">
+                ADT GROUP — <span className="pt-highlight">"Một Trợ Lý AI Làm Việc Bằng Cả 1 Đội Quân"</span>
+              </h2>
+              <p className="pt-section-desc">
+                Đơn vị tiên phong chuyển đổi số và phát triển giải pháp trí tuệ nhân tạo thực chiến tại Việt Nam: sở hữu <strong>Bộ đôi Trợ lý AI chính quyền</strong> đạt Giải Nhì TP. Hà Nội 2025, nền tảng <strong>Orion AI Agent</strong> quản trị doanh nghiệp và hệ sinh thái cổng thông tin kết nối <strong>TODAY</strong>.
+              </p>
+            </div>
+
+            <div className="pt-adt-shell">
+              {/* Top Identity Bar */}
+              <div className="pt-adt-top-bar">
+                <div className="pt-adt-brand-identity">
+                  <a
+                    href={ADT_GROUP_DATA.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="pt-adt-logo-box"
+                    title="Truy cập adtgroup.net"
+                  >
+                    <img
+                      src={ADT_GROUP_DATA.logo}
+                      alt={ADT_GROUP_DATA.shortName}
+                      className="pt-adt-logo-img"
+                      loading="lazy"
+                    />
+                  </a>
+                  <div className="pt-adt-title-group">
+                    <div className="pt-adt-verified-row">
+                      <span className="pt-adt-pill-crimson">
+                        <i className="ti ti-shield-check"></i> Doanh Nghiệp Công Nghệ • MST: {ADT_GROUP_DATA.taxCode}
+                      </span>
+                      <span className="pt-adt-pill-award">
+                        <i className="ti ti-trophy"></i> Giải Nhì Cải Cách Hành Chính TP. Hà Nội 2025
+                      </span>
+                    </div>
+                    <h3 className="pt-adt-company-name">{ADT_GROUP_DATA.name}</h3>
+                    <div className="pt-adt-slogan">{ADT_GROUP_DATA.slogan} • {ADT_GROUP_DATA.tagline}</div>
+                  </div>
+                </div>
+
+                <div className="pt-adt-cta-top">
+                  <a
+                    href={ADT_GROUP_DATA.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="pt-adt-btn-primary"
+                  >
+                    <i className="ti ti-world"></i>
+                    <span>Khám phá adtgroup.net</span>
+                    <i className="ti ti-external-link"></i>
+                  </a>
+                  <button
+                    type="button"
+                    onClick={() => scrollToConsult('Kết nối tư vấn giải pháp AI (Trợ lý Chính quyền, Orion AI, Nền tảng TODAY) cùng ADT GROUP')}
+                    className="pt-adt-btn-ghost"
+                  >
+                    <i className="ti ti-send"></i>
+                    <span>Nhận Tư Vấn Chuyển Đổi Số AI</span>
+                  </button>
+                </div>
+              </div>
+
+              {/* 2-Column Showcase */}
+              <div className="pt-adt-main-grid">
+                {/* Cột Trái: Gallery tương tác 3 giải pháp + 4 Điểm sáng công nghệ */}
+                <div className="pt-adt-left-col">
+                  <div>
+                    <div className="pt-adt-gallery-stage">
+                      <img
+                        src={activeAdtSlide.image}
+                        alt={activeAdtSlide.title}
+                        className="pt-adt-gallery-img"
+                        loading="lazy"
+                      />
+                      <div className="pt-adt-gallery-caption">
+                        <span className="pt-adt-gallery-tag">{activeAdtSlide.tag}</span>
+                        <h4 className="pt-adt-gallery-title">{activeAdtSlide.title}</h4>
+                        <p className="pt-adt-gallery-desc">{activeAdtSlide.desc}</p>
+                      </div>
+                    </div>
+
+                    <div className="pt-adt-gallery-tabs">
+                      {ADT_GROUP_DATA.gallery.map((item, idx) => (
+                        <button
+                          key={item.id}
+                          type="button"
+                          className={`pt-adt-gallery-tab ${adtGalleryIdx === idx ? 'active' : ''}`}
+                          onClick={() => setAdtGalleryIdx(idx)}
+                        >
+                          <i className={`ti ${item.icon}`}></i>
+                          <span>{item.tabLabel}</span>
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="pt-adt-highlights-grid">
+                    {ADT_GROUP_DATA.highlights.map((hl, idx) => (
+                      <div key={idx} className="pt-adt-hl-box">
+                        <div className="pt-adt-hl-icon">
+                          <i className={`ti ${hl.icon}`}></i>
+                        </div>
+                        <div>
+                          <div className="pt-adt-hl-title">{hl.title}</div>
+                          <div className="pt-adt-hl-desc">{hl.desc}</div>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Cột Phải: Bộ 3 Sản Phẩm AI & Nền Tảng Số Chủ Đạo */}
+                <div className="pt-adt-right-col">
+                  <div className="pt-adt-products-header">
+                    <h4 className="pt-adt-products-heading">
+                      <i className="ti ti-sparkles"></i>
+                      <span>Bộ 3 Sản Phẩm AI & Nền Tảng Số Chủ Đạo Của ADT</span>
+                    </h4>
+                    <a
+                      href={ADT_GROUP_DATA.website}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="pt-adt-more-link"
+                    >
+                      Hệ sinh thái ADT →
+                    </a>
+                  </div>
+
+                  <div className="pt-adt-products-stack">
+                    {ADT_GROUP_DATA.flagshipProducts.map((prod, idx) => (
+                      <div key={idx} className="pt-adt-product-card">
+                        <div className="pt-adt-card-top">
+                          <div className="pt-adt-title-wrap">
+                            <span className={`pt-adt-badge pt-adt-tone-${prod.badgeTone}`}>
+                              {prod.badge}
+                            </span>
+                            <h5 className="pt-adt-prod-title">{prod.name}</h5>
+                          </div>
+                          <a
+                            href={prod.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="pt-adt-btn-link"
+                          >
+                            <span>{prod.ctaText}</span>
+                            <i className="ti ti-arrow-up-right"></i>
+                          </a>
+                        </div>
+
+                        <p className="pt-adt-prod-desc">{prod.desc}</p>
+
+                        <div className="pt-adt-features-row">
+                          {prod.features.map((feat, fIdx) => (
+                            <span key={fIdx} className="pt-adt-feat-pill">
+                              <i className="ti ti-check"></i>
+                              <span>{feat}</span>
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              {/* Footer Contact Strip */}
+              <div className="pt-adt-footer-strip">
+                <div className="pt-adt-branches">
+                  <span className="pt-adt-branch-item">
+                    <i className="ti ti-map-pin"></i>
+                    <span>{ADT_GROUP_DATA.address}</span>
+                  </span>
+                  <span className="pt-adt-branch-item">
+                    <i className="ti ti-mail"></i>
+                    <span>Email: {ADT_GROUP_DATA.email}</span>
+                  </span>
+                </div>
+                <div className="pt-adt-hotlines">
+                  <a href={`tel:${ADT_GROUP_DATA.hotline.replace(/\s+/g, '')}`} className="pt-adt-hotline-pill">
+                    <i className="ti ti-phone-call"></i>
+                    <span className="notranslate" translate="no">Hotline: {ADT_GROUP_DATA.hotline}</span>
+                  </a>
+                  <a href={ADT_GROUP_DATA.website} target="_blank" rel="noopener noreferrer" className="pt-adt-web-pill">
+                    <i className="ti ti-world"></i>
+                    <span>www.adtgroup.net</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ========================================================
+            1.7. DOANH NGHIỆP NỔI BẬT 03: SÂM NGỌC LINH NGHỊ GIA (SAMNGHIGIA.COM)
+            ======================================================== */}
+        <section className="pt-sam-spotlight-section" id="doanh-nghiep-sam-ngoc-linh">
+          <div className="pt-section-container">
+            <div className="pt-section-header">
+              <div className="pt-section-badge">
+                <i className="ti ti-crown"></i>
+                <span>Doanh Nghiệp Nổi Bật • Điển Hình Chuỗi Giá Trị Khép Kín</span>
+              </div>
+              <h2 className="pt-section-title">
+                Sâm Ngọc Linh Nghị Gia — <span className="pt-highlight">"Sâm Thật, Giá Trị Thật"</span>
+              </h2>
+              <p className="pt-section-desc">
+                Doanh nghiệp tiêu biểu do <strong>TS. Lê Văn Nghị</strong> sáng lập và điều hành — sở hữu vườn rừng Sâm Ngọc Linh nguyên sinh tại độ cao 1.500m – 1.700m (Nam Trà My, Quảng Nam) cùng hệ sinh thái chế phẩm chăm sóc sức khỏe đạt chuẩn quốc tế ISO 22000:2018.
+              </p>
+            </div>
+
+            <div className="pt-sam-shell">
+              {/* Top Forest-Green Imperial Header Band */}
+              <div className="pt-sam-header-band">
+                <div className="pt-sam-brand-identity">
+                  <a
+                    href={SAM_NGHI_GIA_DATA.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="pt-sam-logo-box"
+                    title="Truy cập samnghigia.com"
+                  >
+                    <img
+                      src={SAM_NGHI_GIA_DATA.logo}
+                      alt={SAM_NGHI_GIA_DATA.shortName}
+                      className="pt-sam-logo-img"
+                      loading="lazy"
+                    />
+                  </a>
+                  <div className="pt-sam-title-group">
+                    <div className="pt-sam-verified-row">
+                      <span className="pt-sam-pill-gold">
+                        <i className="ti ti-shield-check"></i> Doanh Nghiệp Nổi Bật • MST: {SAM_NGHI_GIA_DATA.taxCode}
+                      </span>
+                      <span className="pt-sam-pill-iso">
+                        <i className="ti ti-certificate"></i> ISO 22000:2018 & Bằng Khen VCCI
+                      </span>
+                    </div>
+                    <h3 className="pt-sam-company-name">{SAM_NGHI_GIA_DATA.name}</h3>
+                    <div className="pt-sam-slogan">{SAM_NGHI_GIA_DATA.slogan} • {SAM_NGHI_GIA_DATA.founder}</div>
+                  </div>
+                </div>
+
+                <div className="pt-sam-cta-top">
+                  <a
+                    href={SAM_NGHI_GIA_DATA.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="pt-sam-btn-gold"
+                  >
+                    <i className="ti ti-world"></i>
+                    <span>Khám phá samnghigia.com</span>
+                    <i className="ti ti-external-link"></i>
+                  </a>
+                  <button
+                    type="button"
+                    onClick={() => scrollToConsult('Kết nối hợp tác Đại lý / Quà biếu Doanh nghiệp cùng Sâm Ngọc Linh Nghị Gia (samnghigia.com)')}
+                    className="pt-sam-btn-outline"
+                  >
+                    <i className="ti ti-handshake"></i>
+                    <span>Kết nối Giao thương & Quà tặng B2B</span>
+                  </button>
+                </div>
+              </div>
+
+              {/* Body Split (Nhịp đảo chiều: Trái 4 Sản phẩm chủ lực • Phải Gallery & 4 Giá trị cốt lõi) */}
+              <div className="pt-sam-body-grid">
+                {/* Cột Trái: 4 Dòng Sản Phẩm Chủ Lực */}
+                <div className="pt-sam-products-col">
+                  <div className="pt-sam-products-header">
+                    <h4 className="pt-sam-products-heading">
+                      <i className="ti ti-sparkles"></i>
+                      <span>Hệ Sinh Thái Sản Phẩm Chủ Lực Sâm Ngọc Linh Nghị Gia</span>
+                    </h4>
+                    <a
+                      href={SAM_NGHI_GIA_DATA.website}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="pt-sam-more-link"
+                    >
+                      Xem trọn bộ sản phẩm →
+                    </a>
+                  </div>
+
+                  <div className="pt-sam-products-grid">
+                    {SAM_NGHI_GIA_DATA.products.map((prod, idx) => (
+                      <a
+                        key={idx}
+                        href={prod.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="pt-sam-prod-card"
+                      >
+                        <div className="pt-sam-prod-thumb">
+                          <img src={prod.image} alt={prod.name} loading="lazy" />
+                          <span className="pt-sam-prod-badge">{prod.badge}</span>
+                        </div>
+                        <div className="pt-sam-prod-body">
+                          <div>
+                            <h5 className="pt-sam-prod-title">{prod.name}</h5>
+                            <p className="pt-sam-prod-desc">{prod.desc}</p>
+                          </div>
+                          <span className="pt-sam-prod-link">
+                            <span>Tìm hiểu trên samnghigia.com</span>
+                            <i className="ti ti-arrow-up-right"></i>
+                          </span>
+                        </div>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Cột Phải: Interactive Story Gallery + 4 Điểm Nổi Bật */}
+                <div className="pt-sam-story-col">
+                  <div>
+                    <div className="pt-sam-gallery-stage">
+                      <img
+                        src={activeSamSlide.image}
+                        alt={activeSamSlide.title}
+                        className="pt-sam-gallery-img"
+                        loading="lazy"
+                      />
+                      <div className="pt-sam-gallery-caption">
+                        <span className="pt-sam-gallery-tag">{activeSamSlide.tag}</span>
+                        <h4 className="pt-sam-gallery-title">{activeSamSlide.title}</h4>
+                        <p className="pt-sam-gallery-desc">{activeSamSlide.desc}</p>
+                      </div>
+                    </div>
+
+                    <div className="pt-sam-gallery-tabs">
+                      {SAM_NGHI_GIA_DATA.gallery.map((item, idx) => (
+                        <button
+                          key={item.id}
+                          type="button"
+                          className={`pt-sam-gallery-tab ${samGalleryIdx === idx ? 'active' : ''}`}
+                          onClick={() => setSamGalleryIdx(idx)}
+                        >
+                          <i className={`ti ${item.icon}`}></i>
+                          <span>{item.tabLabel}</span>
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="pt-sam-highlights-grid">
+                    {SAM_NGHI_GIA_DATA.highlights.map((hl, idx) => (
+                      <div key={idx} className="pt-sam-hl-box">
+                        <div className="pt-sam-hl-icon">
+                          <i className={`ti ${hl.icon}`}></i>
+                        </div>
+                        <div>
+                          <div className="pt-sam-hl-title">{hl.title}</div>
+                          <div className="pt-sam-hl-desc">{hl.desc}</div>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              {/* Footer Showroom & Hotlines */}
+              <div className="pt-sam-footer-strip">
+                <div className="pt-sam-branches">
+                  {SAM_NGHI_GIA_DATA.branches.map((br, idx) => (
+                    <span key={idx} className="pt-sam-branch-item">
+                      <i className="ti ti-map-pin"></i>
+                      <span>{br}</span>
+                    </span>
+                  ))}
+                </div>
+                <div className="pt-sam-hotlines">
+                  <a href={`tel:${SAM_NGHI_GIA_DATA.hotline1.replace(/\./g, '')}`} className="pt-sam-hotline-pill">
+                    <i className="ti ti-phone-call"></i>
+                    <span className="notranslate" translate="no">Hotline: {SAM_NGHI_GIA_DATA.hotline1}</span>
+                  </a>
+                  <a href={`tel:${SAM_NGHI_GIA_DATA.hotline2.replace(/\./g, '')}`} className="pt-sam-hotline-pill">
+                    <i className="ti ti-phone-call"></i>
+                    <span className="notranslate" translate="no">{SAM_NGHI_GIA_DATA.hotline2}</span>
+                  </a>
                 </div>
               </div>
             </div>
