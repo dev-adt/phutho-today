@@ -111,6 +111,52 @@ const HomeEventCountdown = React.memo(({ eventDate }) => {
 });
 
 // ==============================================================================
+// 0. DOANH NGHIỆP NỔI BẬT (FEATURED ENTERPRISE SPOTLIGHT - CNCTECH GROUP)
+// ==============================================================================
+const FEATURED_ENTERPRISE = {
+  name: 'Tập đoàn CNCTech (CNCTech Group)',
+  tagline: 'Dịch vụ Sản xuất Tích hợp từ Việt Nam • Hệ sinh thái Công nghiệp Xanh, Thông minh',
+  badge: 'Đối tác Công nghiệp Tiêu biểu • Từ 2008',
+  logo: '/images/cnctech/cnctech-logo.png',
+  image: '/images/cnctech/cnctech-factory.webp',
+  website: 'https://cnctech.com.vn/vi',
+  phone: '+84 868 208 111',
+  address: 'Lô F1-2-3, KCN Thăng Long, Bình Nguyên, Tỉnh Phú Thọ',
+  summary: 'Hơn 18 năm tiên phong trong lĩnh vực công nghệ sản xuất tiên tiến, cơ khí chính xác và phát triển hạ tầng công nghiệp xanh. CNCTech kết nối liền mạch từ ý tưởng, chế tạo khuôn mẫu, gia công CNC, sản xuất điện tử đến nhà xưởng & logistics — khẳng định vị thế "Made in Vietnam" trong chuỗi cung ứng toàn cầu.',
+  stats: [
+    { icon: 'ti-building-factory-2', value: '60.000 m²', label: '08 Nhà máy sản xuất' },
+    { icon: 'ti-users-group', value: '2.000+', label: 'Kỹ sư & Nhân sự' },
+    { icon: 'ti-cpu', value: '400+', label: 'Máy gia công CNC' },
+    { icon: 'ti-robot', value: '500+', label: 'Hệ thống tự động/năm' }
+  ],
+  pillars: [
+    {
+      icon: 'ti-settings-automation',
+      title: 'Công Nghệ Sản Xuất',
+      desc: 'Gia công CNC chính xác, chế tạo 300+ khuôn mẫu/năm, ép phun nhựa, kim loại tấm, tự động hóa & sản xuất điện tử EMS (OEM/ODM).'
+    },
+    {
+      icon: 'ti-trees',
+      title: 'Giải Pháp Công Nghiệp',
+      desc: 'Phát triển hạ tầng KCN xanh & thông minh (KCN Nam Bình Xuyên – Green Park, CNCTech Bá Thiện 1, CCN Hợp Thịnh) & nhà xưởng trọn gói.'
+    },
+    {
+      icon: 'ti-truck-delivery',
+      title: 'Dịch Vụ Logistics',
+      desc: 'Hệ thống kho bãi chuẩn quốc tế, kho ngoại quan và trung tâm phân phối ứng dụng công nghệ số tối ưu chuỗi cung ứng FDI.'
+    }
+  ],
+  certifications: [
+    { code: 'ISO 9001:2015', note: 'Chất lượng' },
+    { code: 'ISO 14001:2015', note: 'Môi trường' },
+    { code: 'IATF 16949', note: 'Ô tô & Xe máy' },
+    { code: 'AS 9100', note: 'Hàng không vũ trụ' },
+    { code: 'ISO/IEC 27001', note: 'An toàn thông tin' }
+  ],
+  values: ['Chính trực', 'Chất lượng', 'Đúng tiến độ']
+};
+
+// ==============================================================================
 // 1. DỮ LIỆU ĐẶC SẮC: BA KHÔNG GIAN HỘI TỤ (TRI-ZONE PANORAMA)
 // ==============================================================================
 const TOP_TRI_ZONES = [
@@ -756,6 +802,150 @@ export const Home = () => {
             </div>
           </div>
         </div>
+
+        {/* ========================================================
+            1.5. DOANH NGHIỆP NỔI BẬT (FEATURED ENTERPRISE - CNCTECH GROUP)
+            ======================================================== */}
+        <section className="pt-featured-biz-section" id="doanh-nghiep-noi-bat">
+          <div className="pt-section-container">
+            <div className="pt-section-header">
+              <div className="pt-section-badge">
+                <i className="ti ti-award"></i>
+                <span>Doanh Nghiệp Nổi Bật</span>
+              </div>
+              <h2 className="pt-section-title">
+                Tiêu Điểm Doanh Nghiệp — <span className="pt-highlight">Tập đoàn CNCTech</span>
+              </h2>
+              <p className="pt-section-desc">
+                Biểu tượng năng lực công nghệ sản xuất tích hợp, hạ tầng khu công nghiệp xanh và logistics thông minh đặt trụ sở chính tại tỉnh Phú Thọ mới.
+              </p>
+            </div>
+
+            <div className="pt-featured-biz-card">
+              {/* CỘT TRÁI: HÌNH ẢNH NHÀ MÁY & NHẬN DIỆN THƯƠNG HIỆU */}
+              <div
+                className="pt-featured-biz-visual"
+                style={{ backgroundImage: `url(${FEATURED_ENTERPRISE.image})` }}
+              >
+                <div className="pt-featured-biz-visual-overlay">
+                  <div className="pt-featured-biz-top-bar">
+                    <div className="pt-featured-biz-logo-box">
+                      <img
+                        src={FEATURED_ENTERPRISE.logo}
+                        alt={FEATURED_ENTERPRISE.name}
+                        className="pt-featured-biz-logo"
+                        loading="lazy"
+                      />
+                    </div>
+                    <div className="pt-featured-biz-ribbon">
+                      <i className="ti ti-star-filled"></i>
+                      <span>{FEATURED_ENTERPRISE.badge}</span>
+                    </div>
+                  </div>
+
+                  <div className="pt-featured-biz-visual-bottom">
+                    <div className="pt-featured-biz-values">
+                      {FEATURED_ENTERPRISE.values.map((val, idx) => (
+                        <span key={idx} className="pt-featured-biz-value-chip">
+                          <i className="ti ti-circle-check-filled"></i> {val}
+                        </span>
+                      ))}
+                    </div>
+                    <h3 className="pt-featured-biz-visual-title">{FEATURED_ENTERPRISE.name}</h3>
+                    <p className="pt-featured-biz-visual-tagline">{FEATURED_ENTERPRISE.tagline}</p>
+
+                    <div className="pt-featured-biz-contact-strip">
+                      <div className="pt-featured-biz-contact-item">
+                        <i className="ti ti-map-pin"></i>
+                        <span>{FEATURED_ENTERPRISE.address}</span>
+                      </div>
+                      <div className="pt-featured-biz-contact-item">
+                        <i className="ti ti-phone-call"></i>
+                        <span className="notranslate" translate="no">{FEATURED_ENTERPRISE.phone}</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* CỘT PHẢI: THÔNG TIN CHÍNH, QUY MÔ, LĨNH VỰC & CHỨNG NHẬN */}
+              <div className="pt-featured-biz-body">
+                <p className="pt-featured-biz-summary">
+                  {FEATURED_ENTERPRISE.summary}
+                </p>
+
+                {/* 4 CHỈ SỐ QUY MÔ NỔI BẬT */}
+                <div className="pt-featured-biz-stats">
+                  {FEATURED_ENTERPRISE.stats.map((st, idx) => (
+                    <div key={idx} className="pt-featured-biz-stat-box">
+                      <div className="pt-featured-biz-stat-icon">
+                        <i className={`ti ${st.icon}`}></i>
+                      </div>
+                      <div className="pt-featured-biz-stat-value notranslate" translate="no">{st.value}</div>
+                      <div className="pt-featured-biz-stat-label">{st.label}</div>
+                    </div>
+                  ))}
+                </div>
+
+                {/* 3 TRỤ CỘT LĨNH VỰC KINH DOANH */}
+                <div className="pt-featured-biz-pillars-title">
+                  <i className="ti ti-layers-intersect"></i>
+                  <span>Ba trụ cột lĩnh vực hoạt động cốt lõi</span>
+                </div>
+                <div className="pt-featured-biz-pillars">
+                  {FEATURED_ENTERPRISE.pillars.map((pillar, idx) => (
+                    <div key={idx} className="pt-featured-biz-pillar-item">
+                      <div className="pt-featured-biz-pillar-head">
+                        <span className="pt-featured-biz-pillar-icon">
+                          <i className={`ti ${pillar.icon}`}></i>
+                        </span>
+                        <h4>{pillar.title}</h4>
+                      </div>
+                      <p>{pillar.desc}</p>
+                    </div>
+                  ))}
+                </div>
+
+                {/* CHỨNG NHẬN QUỐC TẾ */}
+                <div className="pt-featured-biz-certs-wrap">
+                  <span className="pt-featured-biz-certs-label">
+                    <i className="ti ti-shield-check"></i> Chứng nhận quốc tế:
+                  </span>
+                  <div className="pt-featured-biz-certs-list">
+                    {FEATURED_ENTERPRISE.certifications.map((cert, idx) => (
+                      <span key={idx} className="pt-featured-biz-cert-pill" title={cert.note}>
+                        <strong className="notranslate" translate="no">{cert.code}</strong>
+                        <small>• {cert.note}</small>
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                {/* NÚT HÀNH ĐỘNG */}
+                <div className="pt-featured-biz-actions">
+                  <a
+                    href={FEATURED_ENTERPRISE.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="pt-btn-primary"
+                  >
+                    <i className="ti ti-world"></i>
+                    <span>Khám phá cnctech.com.vn</span>
+                    <i className="ti ti-external-link"></i>
+                  </a>
+                  <button
+                    type="button"
+                    onClick={() => scrollToConsult('Kết nối hợp tác B2B cùng Tập đoàn CNCTech')}
+                    className="pt-btn-outline"
+                  >
+                    <i className="ti ti-handshake"></i>
+                    <span>Kết nối hợp tác B2B</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
 
         {/* ========================================================
             2. INTERACTIVE TRI-ZONE PANORAMA HUB (KHÔNG GIAN BA VÙNG HỘI TỤ)
