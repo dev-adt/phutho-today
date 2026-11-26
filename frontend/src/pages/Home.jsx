@@ -166,7 +166,7 @@ const ADT_GROUP_DATA = {
   tagline: 'Một Trợ Lý AI Làm Việc Bằng Cả 1 Đội Quân',
   taxCode: '0108234567',
   website: 'https://www.adtgroup.net/',
-  logo: '/images/adt_logo.svg',
+  logo: '/images/adt_logo.jpg',
   hotline: '0986 354 152',
   email: 'info@adtgroup.net',
   address: 'Khu đô thị Văn Phú, P. Kiến Hưng, Hà Nội',
